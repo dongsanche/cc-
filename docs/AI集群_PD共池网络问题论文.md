@@ -160,7 +160,7 @@
 - **关键结果**：尾延迟改善一个数量级；高优先级请求最高 1.5×；成本节省最高 36%；迁移停机约 20–30 ms，且随序列长度增长近似常数；decode 性能差异 ≤1%。
 - **对共池的启示**：**池内迁移不是“复制 KV”这么简单，而是“在途请求的状态机”**；append-only 使流水线迁移成为可能，这是共池动态调度的基础。
 - **局限**：Gloo/CPU 拷贝路径，不是 RDMA-native；总复制时间仍随序列长度增长（停机常数不等于总成本常数）；没有做网络 QoS/拥塞控制。
-- **链接**：https://www.usenix.org/conference/osdi24/presentation/sun-biao ；https://github.com/AlibabaPAI/llumnix
+- **链接**：https://www.usenix.org/conference/osdi24/presentation/sun-biao ；https://github.com/llumnix-project/llumnix （论文 artifact 链接 `AlibabaPAI/llumnix` 现已重定向至 `llumnix-project/llumnix-ray`）
 
 ### 4.4 LoongServe（SOSP 2024）
 
@@ -531,7 +531,7 @@
 |---|---|---|---|
 | EcoServe | OSDI 2026 | https://www.usenix.org/conference/osdi26/presentation/du | https://github.com/MLSysU/EcoServe |
 | Libra | NSDI 2026 | https://www.usenix.org/conference/nsdi26/presentation/ruan-libra | 未见（论文称 near future） |
-| Llumnix | OSDI 2024 | https://www.usenix.org/conference/osdi24/presentation/sun-biao | https://github.com/AlibabaPAI/llumnix |
+| Llumnix | OSDI 2024 | https://www.usenix.org/conference/osdi24/presentation/sun-biao | https://github.com/llumnix-project/llumnix |
 | LoongServe | SOSP 2024 | https://doi.org/10.1145/3694715.3695948 | https://github.com/LoongServe/LoongServe |
 | Preble | ICLR 2025 | https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html | https://github.com/WukLab/preble |
 | LMetric\* | OSDI 2026 | https://www.usenix.org/conference/osdi26/presentation/zhang-dingyan | https://github.com/blitz-serving/blitz-router |
